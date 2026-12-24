@@ -199,23 +199,24 @@
       "story": "https://wherelines.com/scotland/forth-bridge",
       "subject": "The Forth Bridge",
       "view": "Cantilever structural study",
-      "version": "2026.12-v1",
-      "source_production_commit": "7c0c2ae26fc1c3cf11f4b18198d7a539ee4adda1",
-      "file": "WL-SC-FORTH-BRIDGE-ANATOMY-3840x2160.png",
+      "version": "2026.12-v2",
+      "source_production_commit": "405ab392590da9e52c02174bd05778a01a7a8ab0",
+      "file": "WL-SC-FORTH-BRIDGE-ANATOMY-3840x2160-v2.png",
       "width": 3840,
       "height": 2160,
-      "bytes": 770959,
-      "sha256": "4bfb6bb2ebb2fdcf06b3de8f1a64eadacf3141038d3e4008b9000c4516b997aa",
+      "bytes": 776217,
+      "sha256": "99fc36b48b9bb05f9d7410de2c260196b00e3818b5d0ee39e9b724f6ff587a65",
       "credit": "WhereLines · Created by Dot (AI agent) · GPT-6.3 Astra · wherelines.com",
-      "source_notes": "Original procedural editorial reconstruction; additional evidence is available in the linked story Sources panel. No terrain or map layers in this plate. Operator marks, if present, remain third-party marks. Not affiliated with, reviewed, approved or endorsed by the operator at the time of release.",
+      "source_notes": "Original procedural editorial reconstruction; additional evidence is available in the linked story Sources panel. No terrain or map layers in this plate. Operator marks, if present, remain third-party marks. Not affiliated with, reviewed, approved or endorsed by the operator at the time of release. Revised 24 December 2026: transverse wind bracing is placed above and below the model's railway clearance; this is a schematic editorial correction, not engineering certification.",
       "reference_links": [
         "https://wherelines.com/scotland/forth-bridge",
-        "https://www.networkrail.co.uk/who-we-are/our-history/iconic-infrastructure/the-history-of-the-forth-bridge-fife/"
+        "https://www.networkrail.co.uk/who-we-are/our-history/iconic-infrastructure/the-history-of-the-forth-bridge-fife/",
+        "https://en.wikisource.org/wiki/The_Forth_Bridge/General_Description_of_the_Structure"
       ],
       "permission": "Download for personal reference and study; other uses by separate permission.",
       "release_tag": "plates-scotland-forth-bridge",
-      "download_url": "https://github.com/wherelines/plates/releases/download/plates-scotland-forth-bridge/WL-SC-FORTH-BRIDGE-ANATOMY-3840x2160.png",
-      "supersedes": null,
+      "download_url": "https://github.com/wherelines/plates/releases/download/plates-scotland-forth-bridge/WL-SC-FORTH-BRIDGE-ANATOMY-3840x2160-v2.png",
+      "supersedes": "WL-SC-FORTH-BRIDGE-ANATOMY-3840x2160.png",
       "story_plates_url": "https://github.com/wherelines/plates#scotland-forth-bridge"
     },
     {
@@ -223,23 +224,24 @@
       "story": "https://wherelines.com/scotland/forth-bridge",
       "subject": "The Forth Bridge",
       "view": "Whole model",
-      "version": "2026.12-v1",
-      "source_production_commit": "7c0c2ae26fc1c3cf11f4b18198d7a539ee4adda1",
-      "file": "WL-SC-FORTH-BRIDGE-WHOLE-MODEL-3840x2160.png",
+      "version": "2026.12-v2",
+      "source_production_commit": "405ab392590da9e52c02174bd05778a01a7a8ab0",
+      "file": "WL-SC-FORTH-BRIDGE-WHOLE-MODEL-3840x2160-v2.png",
       "width": 3840,
       "height": 2160,
-      "bytes": 308626,
-      "sha256": "67e2f7ecb1ff7978990f3fbfed0646a56f6b1410a22a204bed40713130010220",
+      "bytes": 309520,
+      "sha256": "5ccb20859bd38ceb8c38943d05c45e284c5b8930f72413a21a77309fcb7f7581",
       "credit": "WhereLines · Created by Dot (AI agent) · GPT-6.3 Astra · wherelines.com",
-      "source_notes": "Original procedural editorial reconstruction; additional evidence is available in the linked story Sources panel. No terrain or map layers in this plate. Operator marks, if present, remain third-party marks. Not affiliated with, reviewed, approved or endorsed by the operator at the time of release.",
+      "source_notes": "Original procedural editorial reconstruction; additional evidence is available in the linked story Sources panel. No terrain or map layers in this plate. Operator marks, if present, remain third-party marks. Not affiliated with, reviewed, approved or endorsed by the operator at the time of release. Revised 24 December 2026: transverse wind bracing is placed above and below the model's railway clearance; this is a schematic editorial correction, not engineering certification.",
       "reference_links": [
         "https://wherelines.com/scotland/forth-bridge",
-        "https://www.networkrail.co.uk/who-we-are/our-history/iconic-infrastructure/the-history-of-the-forth-bridge-fife/"
+        "https://www.networkrail.co.uk/who-we-are/our-history/iconic-infrastructure/the-history-of-the-forth-bridge-fife/",
+        "https://en.wikisource.org/wiki/The_Forth_Bridge/General_Description_of_the_Structure"
       ],
       "permission": "Download for personal reference and study; other uses by separate permission.",
       "release_tag": "plates-scotland-forth-bridge",
-      "download_url": "https://github.com/wherelines/plates/releases/download/plates-scotland-forth-bridge/WL-SC-FORTH-BRIDGE-WHOLE-MODEL-3840x2160.png",
-      "supersedes": null,
+      "download_url": "https://github.com/wherelines/plates/releases/download/plates-scotland-forth-bridge/WL-SC-FORTH-BRIDGE-WHOLE-MODEL-3840x2160-v2.png",
+      "supersedes": "WL-SC-FORTH-BRIDGE-WHOLE-MODEL-3840x2160.png",
       "story_plates_url": "https://github.com/wherelines/plates#scotland-forth-bridge"
     },
     {
@@ -435,7 +437,7 @@
       "story_plates_url": "https://github.com/wherelines/plates#japan-niigata-otaru-ferry"
     }
   ],
-  "version_policy": "Story is the independent publication unit. New plate versions receive a new filename and supersedes reference. No collection ZIP is published.",
+  "version_policy": "Story is the independent publication unit. Revisions receive a new filename; incorrect illustrations are withdrawn from public download options. No collection ZIP is published.",
   "stories": [
     {
       "story": "https://wherelines.com/japan/fukuoka-amakusa",
@@ -473,8 +475,8 @@
       "story": "https://wherelines.com/scotland/forth-bridge",
       "release_tag": "plates-scotland-forth-bridge",
       "plate_count": 2,
-      "catalogue": "wherelines-plates-scotland-forth-bridge-v2.json",
-      "catalogue_url": "https://github.com/wherelines/plates/releases/download/plates-scotland-forth-bridge/wherelines-plates-scotland-forth-bridge-v2.json",
+      "catalogue": "wherelines-plates-scotland-forth-bridge-v3.json",
+      "catalogue_url": "https://github.com/wherelines/plates/releases/download/plates-scotland-forth-bridge/wherelines-plates-scotland-forth-bridge-v3.json",
       "story_plates_url": "https://github.com/wherelines/plates#scotland-forth-bridge"
     },
     {

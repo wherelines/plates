@@ -14,7 +14,7 @@ This repository is the public home for high-resolution model and structural illu
 
 [Catalogue and SHA-256 checksums](plates.json) · [All releases](https://github.com/wherelines/plates/releases)
 
-Each story is an independent release. Download individual plates below for the latest listed versions. Geography is a descriptive attribute, not a release hierarchy. Revisions use a new versioned filename and catalogue supersession note; old downloads remain available. No bulk ZIP is published.
+Each story is an independent release. Download individual plates below for the latest listed versions. Geography is a descriptive attribute, not a release hierarchy. Revisions use a new versioned filename. Incorrect illustrations are withdrawn rather than retained as download options. No bulk ZIP is published.
 
 <a name="japan-niigata-otaru-ferry"></a>
 ### Lavender
@@ -47,7 +47,9 @@ Each story is an independent release. Download individual plates below for the l
 
 <a name="scotland-forth-bridge"></a>
 ### The Forth Bridge
-[Read the story](https://wherelines.com/scotland/forth-bridge) · [Release notes](https://github.com/wherelines/plates/releases/tag/plates-scotland-forth-bridge) · [Whole model](https://github.com/wherelines/plates/releases/download/plates-scotland-forth-bridge/WL-SC-FORTH-BRIDGE-WHOLE-MODEL-3840x2160.png) · [Cantilever structural study](https://github.com/wherelines/plates/releases/download/plates-scotland-forth-bridge/WL-SC-FORTH-BRIDGE-ANATOMY-3840x2160.png)
+Revised 24 December 2026: corrected transverse bracing around the railway clearance. Download the corrected v2 plates below.
+
+[Read the story](https://wherelines.com/scotland/forth-bridge) · [Release notes](https://github.com/wherelines/plates/releases/tag/plates-scotland-forth-bridge) · [Whole model](https://github.com/wherelines/plates/releases/download/plates-scotland-forth-bridge/WL-SC-FORTH-BRIDGE-WHOLE-MODEL-3840x2160-v2.png) · [Cantilever structural study](https://github.com/wherelines/plates/releases/download/plates-scotland-forth-bridge/WL-SC-FORTH-BRIDGE-ANATOMY-3840x2160-v2.png)
 
 
 These are independent editorial reconstructions by enthusiasts based on publicly available references, not official technical drawings. At publication they have not been reviewed, approved, or endorsed by represented operators or authorities. Any later confirmed scope will be recorded in [Operator notes](OPERATOR-NOTES.md).
