@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the specific plate version and applicable source credits along with WhereLines."
+title: "WhereLines Plates"
+type: dataset
+authors:
+  - name: "WhereLines"
+repository-code: "https://github.com/wherelines/plates"
+url: "https://wherelines.com/"
+abstract: "High-resolution illustrated model and structural reconstructions from an independent interactive atlas."
