@@ -1,5 +1,5 @@
 {
-  "catalogue_version": 1,
+  "catalogue_version": 2,
   "website": "https://wherelines.com/",
   "plates": [
     {
@@ -21,11 +21,11 @@
         "https://www.amx.co.jp/en/time/"
       ],
       "permission": "Download for personal reference and study; other uses by separate permission.",
-      "issue": "01",
-      "release_tag": "plates-issue-01-japan",
-      "download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-FUKUOKA-AMAKUSA-CUTAWAY-3840x2160.png",
+      "release_tag": "plates-japan-fukuoka-amakusa",
+      "download_url": "https://github.com/wherelines/plates/releases/download/plates-japan-fukuoka-amakusa/WL-JP-FUKUOKA-AMAKUSA-CUTAWAY-3840x2160.png",
       "supersedes": null,
-      "story_plates_url": "https://github.com/wherelines/plates#japan-fukuoka-amakusa"
+      "story_plates_url": "https://github.com/wherelines/plates#japan-fukuoka-amakusa",
+      "archive_download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-FUKUOKA-AMAKUSA-CUTAWAY-3840x2160.png"
     },
     {
       "id": "WL-JP-FUKUOKA-AMAKUSA-WHOLE-MODEL",
@@ -46,11 +46,11 @@
         "https://www.amx.co.jp/en/time/"
       ],
       "permission": "Download for personal reference and study; other uses by separate permission.",
-      "issue": "01",
-      "release_tag": "plates-issue-01-japan",
-      "download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-FUKUOKA-AMAKUSA-WHOLE-MODEL-3840x2160.png",
+      "release_tag": "plates-japan-fukuoka-amakusa",
+      "download_url": "https://github.com/wherelines/plates/releases/download/plates-japan-fukuoka-amakusa/WL-JP-FUKUOKA-AMAKUSA-WHOLE-MODEL-3840x2160.png",
       "supersedes": null,
-      "story_plates_url": "https://github.com/wherelines/plates#japan-fukuoka-amakusa"
+      "story_plates_url": "https://github.com/wherelines/plates#japan-fukuoka-amakusa",
+      "archive_download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-FUKUOKA-AMAKUSA-WHOLE-MODEL-3840x2160.png"
     },
     {
       "id": "WL-SC-BARRA-BEACH-AIRPORT-ANATOMY",
@@ -71,11 +71,11 @@
         "https://www.hial.co.uk/barra-airport"
       ],
       "permission": "Download for personal reference and study; other uses by separate permission.",
-      "issue": "02",
-      "release_tag": "plates-issue-02-scotland",
-      "download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-02-scotland/WL-SC-BARRA-BEACH-AIRPORT-ANATOMY-3840x2160.png",
+      "release_tag": "plates-scotland-barra-beach-airport",
+      "download_url": "https://github.com/wherelines/plates/releases/download/plates-scotland-barra-beach-airport/WL-SC-BARRA-BEACH-AIRPORT-ANATOMY-3840x2160.png",
       "supersedes": null,
-      "story_plates_url": "https://github.com/wherelines/plates#scotland-barra-beach-airport"
+      "story_plates_url": "https://github.com/wherelines/plates#scotland-barra-beach-airport",
+      "archive_download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-02-scotland/WL-SC-BARRA-BEACH-AIRPORT-ANATOMY-3840x2160.png"
     },
     {
       "id": "WL-SC-BARRA-BEACH-AIRPORT-WHOLE-MODEL",
@@ -96,11 +96,11 @@
         "https://www.hial.co.uk/barra-airport"
       ],
       "permission": "Download for personal reference and study; other uses by separate permission.",
-      "issue": "02",
-      "release_tag": "plates-issue-02-scotland",
-      "download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-02-scotland/WL-SC-BARRA-BEACH-AIRPORT-WHOLE-MODEL-3840x2160.png",
+      "release_tag": "plates-scotland-barra-beach-airport",
+      "download_url": "https://github.com/wherelines/plates/releases/download/plates-scotland-barra-beach-airport/WL-SC-BARRA-BEACH-AIRPORT-WHOLE-MODEL-3840x2160.png",
       "supersedes": null,
-      "story_plates_url": "https://github.com/wherelines/plates#scotland-barra-beach-airport"
+      "story_plates_url": "https://github.com/wherelines/plates#scotland-barra-beach-airport",
+      "archive_download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-02-scotland/WL-SC-BARRA-BEACH-AIRPORT-WHOLE-MODEL-3840x2160.png"
     },
     {
       "id": "WL-JP-YAGI-SHINGU-BUS-CUTAWAY",
@@ -121,11 +121,11 @@
         "https://www.narakotsu.co.jp/temporary/yagi-shingu/"
       ],
       "permission": "Download for personal reference and study; other uses by separate permission.",
-      "issue": "01",
-      "release_tag": "plates-issue-01-japan",
-      "download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-YAGI-SHINGU-BUS-CUTAWAY-3840x2160.png",
+      "release_tag": "plates-japan-yagi-shingu-bus",
+      "download_url": "https://github.com/wherelines/plates/releases/download/plates-japan-yagi-shingu-bus/WL-JP-YAGI-SHINGU-BUS-CUTAWAY-3840x2160.png",
       "supersedes": null,
-      "story_plates_url": "https://github.com/wherelines/plates#japan-yagi-shingu-bus"
+      "story_plates_url": "https://github.com/wherelines/plates#japan-yagi-shingu-bus",
+      "archive_download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-YAGI-SHINGU-BUS-CUTAWAY-3840x2160.png"
     },
     {
       "id": "WL-JP-YAGI-SHINGU-BUS-WHOLE-MODEL",
@@ -146,11 +146,11 @@
         "https://www.narakotsu.co.jp/temporary/yagi-shingu/"
       ],
       "permission": "Download for personal reference and study; other uses by separate permission.",
-      "issue": "01",
-      "release_tag": "plates-issue-01-japan",
-      "download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-YAGI-SHINGU-BUS-WHOLE-MODEL-3840x2160.png",
+      "release_tag": "plates-japan-yagi-shingu-bus",
+      "download_url": "https://github.com/wherelines/plates/releases/download/plates-japan-yagi-shingu-bus/WL-JP-YAGI-SHINGU-BUS-WHOLE-MODEL-3840x2160.png",
       "supersedes": null,
-      "story_plates_url": "https://github.com/wherelines/plates#japan-yagi-shingu-bus"
+      "story_plates_url": "https://github.com/wherelines/plates#japan-yagi-shingu-bus",
+      "archive_download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-YAGI-SHINGU-BUS-WHOLE-MODEL-3840x2160.png"
     },
     {
       "id": "WL-SC-FALKIRK-WHEEL-ANATOMY",
@@ -171,11 +171,11 @@
         "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel"
       ],
       "permission": "Download for personal reference and study; other uses by separate permission.",
-      "issue": "02",
-      "release_tag": "plates-issue-02-scotland",
-      "download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-02-scotland/WL-SC-FALKIRK-WHEEL-ANATOMY-3840x2160.png",
+      "release_tag": "plates-scotland-falkirk-wheel",
+      "download_url": "https://github.com/wherelines/plates/releases/download/plates-scotland-falkirk-wheel/WL-SC-FALKIRK-WHEEL-ANATOMY-3840x2160.png",
       "supersedes": null,
-      "story_plates_url": "https://github.com/wherelines/plates#scotland-falkirk-wheel"
+      "story_plates_url": "https://github.com/wherelines/plates#scotland-falkirk-wheel",
+      "archive_download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-02-scotland/WL-SC-FALKIRK-WHEEL-ANATOMY-3840x2160.png"
     },
     {
       "id": "WL-SC-FALKIRK-WHEEL-WHOLE-MODEL",
@@ -196,11 +196,11 @@
         "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel"
       ],
       "permission": "Download for personal reference and study; other uses by separate permission.",
-      "issue": "02",
-      "release_tag": "plates-issue-02-scotland",
-      "download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-02-scotland/WL-SC-FALKIRK-WHEEL-WHOLE-MODEL-3840x2160.png",
+      "release_tag": "plates-scotland-falkirk-wheel",
+      "download_url": "https://github.com/wherelines/plates/releases/download/plates-scotland-falkirk-wheel/WL-SC-FALKIRK-WHEEL-WHOLE-MODEL-3840x2160.png",
       "supersedes": null,
-      "story_plates_url": "https://github.com/wherelines/plates#scotland-falkirk-wheel"
+      "story_plates_url": "https://github.com/wherelines/plates#scotland-falkirk-wheel",
+      "archive_download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-02-scotland/WL-SC-FALKIRK-WHEEL-WHOLE-MODEL-3840x2160.png"
     },
     {
       "id": "WL-SC-FORTH-BRIDGE-ANATOMY",
@@ -221,11 +221,11 @@
         "https://www.networkrail.co.uk/who-we-are/our-history/iconic-infrastructure/the-history-of-the-forth-bridge-fife/"
       ],
       "permission": "Download for personal reference and study; other uses by separate permission.",
-      "issue": "02",
-      "release_tag": "plates-issue-02-scotland",
-      "download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-02-scotland/WL-SC-FORTH-BRIDGE-ANATOMY-3840x2160.png",
+      "release_tag": "plates-scotland-forth-bridge",
+      "download_url": "https://github.com/wherelines/plates/releases/download/plates-scotland-forth-bridge/WL-SC-FORTH-BRIDGE-ANATOMY-3840x2160.png",
       "supersedes": null,
-      "story_plates_url": "https://github.com/wherelines/plates#scotland-forth-bridge"
+      "story_plates_url": "https://github.com/wherelines/plates#scotland-forth-bridge",
+      "archive_download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-02-scotland/WL-SC-FORTH-BRIDGE-ANATOMY-3840x2160.png"
     },
     {
       "id": "WL-SC-FORTH-BRIDGE-WHOLE-MODEL",
@@ -246,11 +246,11 @@
         "https://www.networkrail.co.uk/who-we-are/our-history/iconic-infrastructure/the-history-of-the-forth-bridge-fife/"
       ],
       "permission": "Download for personal reference and study; other uses by separate permission.",
-      "issue": "02",
-      "release_tag": "plates-issue-02-scotland",
-      "download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-02-scotland/WL-SC-FORTH-BRIDGE-WHOLE-MODEL-3840x2160.png",
+      "release_tag": "plates-scotland-forth-bridge",
+      "download_url": "https://github.com/wherelines/plates/releases/download/plates-scotland-forth-bridge/WL-SC-FORTH-BRIDGE-WHOLE-MODEL-3840x2160.png",
       "supersedes": null,
-      "story_plates_url": "https://github.com/wherelines/plates#scotland-forth-bridge"
+      "story_plates_url": "https://github.com/wherelines/plates#scotland-forth-bridge",
+      "archive_download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-02-scotland/WL-SC-FORTH-BRIDGE-WHOLE-MODEL-3840x2160.png"
     },
     {
       "id": "WL-JP-ENODEN-CUTAWAY",
@@ -271,11 +271,11 @@
         "https://enoden.co.jp/en/tourism/access/"
       ],
       "permission": "Download for personal reference and study; other uses by separate permission.",
-      "issue": "01",
-      "release_tag": "plates-issue-01-japan",
-      "download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-ENODEN-CUTAWAY-3840x2160.png",
+      "release_tag": "plates-japan-enoden",
+      "download_url": "https://github.com/wherelines/plates/releases/download/plates-japan-enoden/WL-JP-ENODEN-CUTAWAY-3840x2160.png",
       "supersedes": null,
-      "story_plates_url": "https://github.com/wherelines/plates#japan-enoden"
+      "story_plates_url": "https://github.com/wherelines/plates#japan-enoden",
+      "archive_download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-ENODEN-CUTAWAY-3840x2160.png"
     },
     {
       "id": "WL-JP-ENODEN-EXPLODED",
@@ -296,11 +296,11 @@
         "https://enoden.co.jp/en/tourism/access/"
       ],
       "permission": "Download for personal reference and study; other uses by separate permission.",
-      "issue": "01",
-      "release_tag": "plates-issue-01-japan",
-      "download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-ENODEN-EXPLODED-3840x2160.png",
+      "release_tag": "plates-japan-enoden",
+      "download_url": "https://github.com/wherelines/plates/releases/download/plates-japan-enoden/WL-JP-ENODEN-EXPLODED-3840x2160.png",
       "supersedes": null,
-      "story_plates_url": "https://github.com/wherelines/plates#japan-enoden"
+      "story_plates_url": "https://github.com/wherelines/plates#japan-enoden",
+      "archive_download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-ENODEN-EXPLODED-3840x2160.png"
     },
     {
       "id": "WL-JP-ENODEN-WHOLE-MODEL",
@@ -321,11 +321,11 @@
         "https://enoden.co.jp/en/tourism/access/"
       ],
       "permission": "Download for personal reference and study; other uses by separate permission.",
-      "issue": "01",
-      "release_tag": "plates-issue-01-japan",
-      "download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-ENODEN-WHOLE-MODEL-3840x2160.png",
+      "release_tag": "plates-japan-enoden",
+      "download_url": "https://github.com/wherelines/plates/releases/download/plates-japan-enoden/WL-JP-ENODEN-WHOLE-MODEL-3840x2160.png",
       "supersedes": null,
-      "story_plates_url": "https://github.com/wherelines/plates#japan-enoden"
+      "story_plates_url": "https://github.com/wherelines/plates#japan-enoden",
+      "archive_download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-ENODEN-WHOLE-MODEL-3840x2160.png"
     },
     {
       "id": "WL-JP-TATEYAMA-ROPEWAY-CUTAWAY",
@@ -346,11 +346,11 @@
         "https://www.alpen-route.com/en/transportation/"
       ],
       "permission": "Download for personal reference and study; other uses by separate permission.",
-      "issue": "01",
-      "release_tag": "plates-issue-01-japan",
-      "download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-TATEYAMA-ROPEWAY-CUTAWAY-3840x2160.png",
+      "release_tag": "plates-japan-tateyama-ropeway",
+      "download_url": "https://github.com/wherelines/plates/releases/download/plates-japan-tateyama-ropeway/WL-JP-TATEYAMA-ROPEWAY-CUTAWAY-3840x2160.png",
       "supersedes": null,
-      "story_plates_url": "https://github.com/wherelines/plates#japan-tateyama-ropeway"
+      "story_plates_url": "https://github.com/wherelines/plates#japan-tateyama-ropeway",
+      "archive_download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-TATEYAMA-ROPEWAY-CUTAWAY-3840x2160.png"
     },
     {
       "id": "WL-JP-TATEYAMA-ROPEWAY-WHOLE-MODEL",
@@ -371,11 +371,11 @@
         "https://www.alpen-route.com/en/transportation/"
       ],
       "permission": "Download for personal reference and study; other uses by separate permission.",
-      "issue": "01",
-      "release_tag": "plates-issue-01-japan",
-      "download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-TATEYAMA-ROPEWAY-WHOLE-MODEL-3840x2160.png",
+      "release_tag": "plates-japan-tateyama-ropeway",
+      "download_url": "https://github.com/wherelines/plates/releases/download/plates-japan-tateyama-ropeway/WL-JP-TATEYAMA-ROPEWAY-WHOLE-MODEL-3840x2160.png",
       "supersedes": null,
-      "story_plates_url": "https://github.com/wherelines/plates#japan-tateyama-ropeway"
+      "story_plates_url": "https://github.com/wherelines/plates#japan-tateyama-ropeway",
+      "archive_download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-TATEYAMA-ROPEWAY-WHOLE-MODEL-3840x2160.png"
     },
     {
       "id": "WL-JP-NIIGATA-OTARU-FERRY-CUTAWAY",
@@ -396,11 +396,11 @@
         "https://www.snf.jp/inbound_niigata/"
       ],
       "permission": "Download for personal reference and study; other uses by separate permission.",
-      "issue": "01",
-      "release_tag": "plates-issue-01-japan",
-      "download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-NIIGATA-OTARU-FERRY-CUTAWAY-3840x2160.png",
+      "release_tag": "plates-japan-niigata-otaru-ferry",
+      "download_url": "https://github.com/wherelines/plates/releases/download/plates-japan-niigata-otaru-ferry/WL-JP-NIIGATA-OTARU-FERRY-CUTAWAY-3840x2160.png",
       "supersedes": null,
-      "story_plates_url": "https://github.com/wherelines/plates#japan-niigata-otaru-ferry"
+      "story_plates_url": "https://github.com/wherelines/plates#japan-niigata-otaru-ferry",
+      "archive_download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-NIIGATA-OTARU-FERRY-CUTAWAY-3840x2160.png"
     },
     {
       "id": "WL-JP-NIIGATA-OTARU-FERRY-EXPLODED",
@@ -421,11 +421,11 @@
         "https://www.snf.jp/inbound_niigata/"
       ],
       "permission": "Download for personal reference and study; other uses by separate permission.",
-      "issue": "01",
-      "release_tag": "plates-issue-01-japan",
-      "download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-NIIGATA-OTARU-FERRY-EXPLODED-3840x2160.png",
+      "release_tag": "plates-japan-niigata-otaru-ferry",
+      "download_url": "https://github.com/wherelines/plates/releases/download/plates-japan-niigata-otaru-ferry/WL-JP-NIIGATA-OTARU-FERRY-EXPLODED-3840x2160.png",
       "supersedes": null,
-      "story_plates_url": "https://github.com/wherelines/plates#japan-niigata-otaru-ferry"
+      "story_plates_url": "https://github.com/wherelines/plates#japan-niigata-otaru-ferry",
+      "archive_download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-NIIGATA-OTARU-FERRY-EXPLODED-3840x2160.png"
     },
     {
       "id": "WL-JP-NIIGATA-OTARU-FERRY-WHOLE-MODEL",
@@ -446,30 +446,78 @@
         "https://www.snf.jp/inbound_niigata/"
       ],
       "permission": "Download for personal reference and study; other uses by separate permission.",
-      "issue": "01",
-      "release_tag": "plates-issue-01-japan",
-      "download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-NIIGATA-OTARU-FERRY-WHOLE-MODEL-3840x2160.png",
+      "release_tag": "plates-japan-niigata-otaru-ferry",
+      "download_url": "https://github.com/wherelines/plates/releases/download/plates-japan-niigata-otaru-ferry/WL-JP-NIIGATA-OTARU-FERRY-WHOLE-MODEL-3840x2160.png",
       "supersedes": null,
-      "story_plates_url": "https://github.com/wherelines/plates#japan-niigata-otaru-ferry"
+      "story_plates_url": "https://github.com/wherelines/plates#japan-niigata-otaru-ferry",
+      "archive_download_url": "https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-NIIGATA-OTARU-FERRY-WHOLE-MODEL-3840x2160.png"
     }
   ],
-  "issues": [
+  "version_policy": "Story is the independent publication unit. New versions get a new filename and supersedes reference. The original issue-release download URLs are retained in archive_download_url for compatibility. No collection ZIP is published.",
+  "stories": [
     {
-      "issue": "01",
-      "region": "Japan",
-      "release_tag": "plates-issue-01-japan",
-      "plate_count": 12,
-      "catalogue": "wherelines-plates-issue-01-v1.json",
-      "catalogue_url": "https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/wherelines-plates-issue-01-v1.json"
+      "story": "https://wherelines.com/japan/fukuoka-amakusa",
+      "release_tag": "plates-japan-fukuoka-amakusa",
+      "plate_count": 2,
+      "catalogue": "wherelines-plates-japan-fukuoka-amakusa-v1.json",
+      "catalogue_url": "https://github.com/wherelines/plates/releases/download/plates-japan-fukuoka-amakusa/wherelines-plates-japan-fukuoka-amakusa-v1.json",
+      "story_plates_url": "https://github.com/wherelines/plates#japan-fukuoka-amakusa"
     },
     {
-      "issue": "02",
-      "region": "Scotland",
-      "release_tag": "plates-issue-02-scotland",
-      "plate_count": 6,
-      "catalogue": "wherelines-plates-issue-02-v1.json",
-      "catalogue_url": "https://github.com/wherelines/plates/releases/download/plates-issue-02-scotland/wherelines-plates-issue-02-v1.json"
+      "story": "https://wherelines.com/scotland/barra-beach-airport",
+      "release_tag": "plates-scotland-barra-beach-airport",
+      "plate_count": 2,
+      "catalogue": "wherelines-plates-scotland-barra-beach-airport-v1.json",
+      "catalogue_url": "https://github.com/wherelines/plates/releases/download/plates-scotland-barra-beach-airport/wherelines-plates-scotland-barra-beach-airport-v1.json",
+      "story_plates_url": "https://github.com/wherelines/plates#scotland-barra-beach-airport"
+    },
+    {
+      "story": "https://wherelines.com/japan/yagi-shingu-bus",
+      "release_tag": "plates-japan-yagi-shingu-bus",
+      "plate_count": 2,
+      "catalogue": "wherelines-plates-japan-yagi-shingu-bus-v1.json",
+      "catalogue_url": "https://github.com/wherelines/plates/releases/download/plates-japan-yagi-shingu-bus/wherelines-plates-japan-yagi-shingu-bus-v1.json",
+      "story_plates_url": "https://github.com/wherelines/plates#japan-yagi-shingu-bus"
+    },
+    {
+      "story": "https://wherelines.com/scotland/falkirk-wheel",
+      "release_tag": "plates-scotland-falkirk-wheel",
+      "plate_count": 2,
+      "catalogue": "wherelines-plates-scotland-falkirk-wheel-v1.json",
+      "catalogue_url": "https://github.com/wherelines/plates/releases/download/plates-scotland-falkirk-wheel/wherelines-plates-scotland-falkirk-wheel-v1.json",
+      "story_plates_url": "https://github.com/wherelines/plates#scotland-falkirk-wheel"
+    },
+    {
+      "story": "https://wherelines.com/scotland/forth-bridge",
+      "release_tag": "plates-scotland-forth-bridge",
+      "plate_count": 2,
+      "catalogue": "wherelines-plates-scotland-forth-bridge-v1.json",
+      "catalogue_url": "https://github.com/wherelines/plates/releases/download/plates-scotland-forth-bridge/wherelines-plates-scotland-forth-bridge-v1.json",
+      "story_plates_url": "https://github.com/wherelines/plates#scotland-forth-bridge"
+    },
+    {
+      "story": "https://wherelines.com/japan/enoden",
+      "release_tag": "plates-japan-enoden",
+      "plate_count": 3,
+      "catalogue": "wherelines-plates-japan-enoden-v1.json",
+      "catalogue_url": "https://github.com/wherelines/plates/releases/download/plates-japan-enoden/wherelines-plates-japan-enoden-v1.json",
+      "story_plates_url": "https://github.com/wherelines/plates#japan-enoden"
+    },
+    {
+      "story": "https://wherelines.com/japan/tateyama-ropeway",
+      "release_tag": "plates-japan-tateyama-ropeway",
+      "plate_count": 2,
+      "catalogue": "wherelines-plates-japan-tateyama-ropeway-v1.json",
+      "catalogue_url": "https://github.com/wherelines/plates/releases/download/plates-japan-tateyama-ropeway/wherelines-plates-japan-tateyama-ropeway-v1.json",
+      "story_plates_url": "https://github.com/wherelines/plates#japan-tateyama-ropeway"
+    },
+    {
+      "story": "https://wherelines.com/japan/niigata-otaru-ferry",
+      "release_tag": "plates-japan-niigata-otaru-ferry",
+      "plate_count": 3,
+      "catalogue": "wherelines-plates-japan-niigata-otaru-ferry-v1.json",
+      "catalogue_url": "https://github.com/wherelines/plates/releases/download/plates-japan-niigata-otaru-ferry/wherelines-plates-japan-niigata-otaru-ferry-v1.json",
+      "story_plates_url": "https://github.com/wherelines/plates#japan-niigata-otaru-ferry"
     }
-  ],
-  "version_policy": "Individual plates are canonical, versioned assets. Revised plates use new filenames and supersedes links. Future optional ZIP snapshots, if published, remain immutable. No collection ZIP or snapshot ZIP is currently published."
+  ]
 }
