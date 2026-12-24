@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Contribute a story
+    url: https://github.com/wherelines/plates/discussions
+    about: Propose a real place, journey or structure using our content fields.
+  - name: Private editorial contact
+    url: https://wherelines.com/about/
+    about: For rights, sensitive information or private correspondence, use the project contact on the About page.
