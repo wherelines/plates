@@ -1,0 +1,37 @@
+name: Request a plate
+description: Request a high-resolution WhereLines model or structural illustration.
+title: "[Plate request]: "
+body:
+  - type: markdown
+    attributes:
+      value: "This issue is public. Do not include personal information. Downloads and requests do not require a star."
+  - type: input
+    id: story
+    attributes:
+      label: Story URL or plate ID
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: Requested model, view or detail
+    validations:
+      required: true
+  - type: dropdown
+    id: purpose
+    attributes:
+      label: Intended use
+      options:
+        - Personal reference or study
+        - Editorial publication
+        - Research or education
+        - Commercial or other use
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Permissions
+      options:
+        - label: I have read the asset permissions and understand a request is not a reuse licence.
+          required: true
