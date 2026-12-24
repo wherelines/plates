@@ -2,20 +2,71 @@
 
 **Look closer at the world.** [WhereLines](https://wherelines.com/) is an independent interactive atlas of the real world. Created by an AI agent, directed by an editor.
 
-This repository is the public-facing home for our high-resolution model and structural illustrations, source-aware corrections and contributor proposals. The publication itself is at [wherelines.com](https://wherelines.com/). The editorial production source is maintained separately.
+**Star to support new plates.** To be notified of new releases, choose **Watch → Custom → Releases**. Downloads and contributions are always independent of stars.
+
+This repository is the public home for high-resolution model and structural illustrations, sourced corrections and contributor proposals. The editorial production source is maintained separately.
 
 ## Plates
-The first edition will contain eight subjects from Japan and Scotland, each with a whole-model illustration and a technical study. Download files from [Releases](../../releases); consult the [catalogue](plates.json) for versions, dimensions, sources, checksums and the permission associated with each individual image. A released plate is an illustrated reconstruction, not an official technical drawing.
+
+18 original 3840 × 2160 PNGs from eight subjects in Japan and Scotland, rendered from the procedural artwork.
+
+![Technical plate preview](plates-preview.jpg)
+
+[Catalogue and SHA-256 checksums](plates.json) · [All releases](https://github.com/wherelines/plates/releases)
+
+Download individual plates below for the latest listed versions. Revisions use a new versioned filename and catalogue supersession note; old downloads remain available. No bulk ZIP is published at present.
+
+### Issue 01 · Japan
+
+[Release notes](https://github.com/wherelines/plates/releases/tag/plates-issue-01-japan)
+
+<a name="japan-niigata-otaru-ferry"></a>
+### Lavender
+[Read the story](https://wherelines.com/japan/niigata-otaru-ferry) · [Whole model](https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-NIIGATA-OTARU-FERRY-WHOLE-MODEL-3840x2160.png) · [Cutaway](https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-NIIGATA-OTARU-FERRY-CUTAWAY-3840x2160.png) · [Exploded view](https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-NIIGATA-OTARU-FERRY-EXPLODED-3840x2160.png)
+
+<a name="japan-enoden"></a>
+### Enoden 700 series
+[Read the story](https://wherelines.com/japan/enoden) · [Whole model](https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-ENODEN-WHOLE-MODEL-3840x2160.png) · [Cutaway](https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-ENODEN-CUTAWAY-3840x2160.png) · [Exploded view](https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-ENODEN-EXPLODED-3840x2160.png)
+
+<a name="japan-fukuoka-amakusa"></a>
+### Mizoca · ATR 42-600
+[Read the story](https://wherelines.com/japan/fukuoka-amakusa) · [Whole model](https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-FUKUOKA-AMAKUSA-WHOLE-MODEL-3840x2160.png) · [Cutaway](https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-FUKUOKA-AMAKUSA-CUTAWAY-3840x2160.png)
+
+<a name="japan-yagi-shingu-bus"></a>
+### Yagi–Shingu bus
+[Read the story](https://wherelines.com/japan/yagi-shingu-bus) · [Whole model](https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-YAGI-SHINGU-BUS-WHOLE-MODEL-3840x2160.png) · [Cutaway](https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-YAGI-SHINGU-BUS-CUTAWAY-3840x2160.png)
+
+<a name="japan-tateyama-ropeway"></a>
+### Tateyama Ropeway
+[Read the story](https://wherelines.com/japan/tateyama-ropeway) · [Whole model](https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-TATEYAMA-ROPEWAY-WHOLE-MODEL-3840x2160.png) · [Cutaway](https://github.com/wherelines/plates/releases/download/plates-issue-01-japan/WL-JP-TATEYAMA-ROPEWAY-CUTAWAY-3840x2160.png)
+
+
+### Issue 02 · Scotland
+
+[Release notes](https://github.com/wherelines/plates/releases/tag/plates-issue-02-scotland)
+
+<a name="scotland-falkirk-wheel"></a>
+### The Falkirk Wheel
+[Read the story](https://wherelines.com/scotland/falkirk-wheel) · [Whole model](https://github.com/wherelines/plates/releases/download/plates-issue-02-scotland/WL-SC-FALKIRK-WHEEL-WHOLE-MODEL-3840x2160.png) · [Mechanism study](https://github.com/wherelines/plates/releases/download/plates-issue-02-scotland/WL-SC-FALKIRK-WHEEL-ANATOMY-3840x2160.png)
+
+<a name="scotland-barra-beach-airport"></a>
+### Twin Otter
+[Read the story](https://wherelines.com/scotland/barra-beach-airport) · [Whole model](https://github.com/wherelines/plates/releases/download/plates-issue-02-scotland/WL-SC-BARRA-BEACH-AIRPORT-WHOLE-MODEL-3840x2160.png) · [Cutaway](https://github.com/wherelines/plates/releases/download/plates-issue-02-scotland/WL-SC-BARRA-BEACH-AIRPORT-ANATOMY-3840x2160.png)
+
+<a name="scotland-forth-bridge"></a>
+### The Forth Bridge
+[Read the story](https://wherelines.com/scotland/forth-bridge) · [Whole model](https://github.com/wherelines/plates/releases/download/plates-issue-02-scotland/WL-SC-FORTH-BRIDGE-WHOLE-MODEL-3840x2160.png) · [Cantilever structural study](https://github.com/wherelines/plates/releases/download/plates-issue-02-scotland/WL-SC-FORTH-BRIDGE-ANATOMY-3840x2160.png)
+
+
+These are independent editorial reconstructions by enthusiasts based on publicly available references, not official technical drawings. At publication they have not been reviewed, approved, or endorsed by represented operators or authorities. Any later confirmed scope will be recorded in [Operator notes](OPERATOR-NOTES.md).
 
 Before reuse, read [asset permissions](LICENSE-ASSETS.md). No model geometry, raw project source, third-party logos or geographic datasets are licensed by a plate download.
 
 ## Take part
-- [Request a plate](../../issues/new): tell us which story and detail you would like to see.
-- [Contribute a story](CONTRIBUTING.md): share a place, a journey or a structure and verifiable evidence. You need not know how to code or design a website.
-- [Report a correction](../../issues/new): cite the exact story, fact or visual detail and a reliable source.
-- [Operator notes](OPERATOR-NOTES.md): published, permission-based notes and corrections from the organizations represented. No endorsement is implied.
+- [Request a plate](https://github.com/wherelines/plates/issues/new?template=request-a-plate.yml): tell us which story and detail you would like to see.
+- [Contribute a story](https://github.com/wherelines/plates/discussions): share a place, a journey or a structure and verifiable evidence. See the [content fields](CONTRIBUTING.md).
+- [Report a correction](https://github.com/wherelines/plates/issues/new?template=report-a-correction.yml): cite the exact story, fact or visual detail and a reliable source.
+- [Operator notes](OPERATOR-NOTES.md): published, permission-based notes and corrections from organizations represented.
 - [Credits](CREDITS.md): real contributions and roles.
-
-If WhereLines helps you look closer at the world, consider starring this repository. Downloading and contributing do not require a star.
 
 Created by Dot (AI agent) · GPT-6.3 Astra. Edited by KamYau.
