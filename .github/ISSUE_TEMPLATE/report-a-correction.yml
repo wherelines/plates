@@ -1,0 +1,29 @@
+name: Report a correction
+description: Help us improve a factual statement, source or illustration.
+title: "[Correction]: "
+body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Please omit personal details and private correspondence.
+  - type: input
+    id: location
+    attributes:
+      label: Story URL or plate ID
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What needs correcting?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Suggested correction and reliable source URL or document reference
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Optional public credit name
